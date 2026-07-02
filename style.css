@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#001f54,#034078);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    color:white;
+}
+
+.container{
+    width:900px;
+    background:#0a1128;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.header h1{
+    color:#ffd60a;
+    font-size:40px;
+    margin-bottom:8px;
+}
+
+.header p{
+    color:#cfd8dc;
+    font-size:16px;
+}
+
+.team-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.team-info h2{
+    color:#ffd60a;
+    font-size:30px;
+}
+
+.team-info p{
+    color:#cfd8dc;
+}
+
+.score-section{
+    text-align:right;
+}
+
+.score-section h1{
+    font-size:70px;
+    color:#ffd60a;
+}
+
+.score-section p{
+    font-size:18px;
+    color:#ffffff;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.card{
+    background:#112d5c;
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.card h3{
+    font-size:16px;
+    color:#ffffff;
+}
+
+.card p{
+    font-size:24px;
+    color:#4cc9f0;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.section{
+    color:#ffd60a;
+    margin-bottom:15px;
+}
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    margin-bottom:25px;
+}
+
+button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    background:#00509d;
+    color:white;
+    transition:0.3s ease;
+}
+
+button:hover{
+    background:#0466c8;
+    transform:translateY(-3px);
+}
+
+.wicket-btn{
+    grid-column:span 2;
+    background:#d00000;
+}
+
+.wicket-btn:hover{
+    background:#e5383b;
+}
+
+.reset-btn{
+    width:100%;
+    background:#ffd60a;
+    color:black;
+    font-weight:bold;
+}
+
+.reset-btn:hover{
+    background:#ffea00;
+}
+
+#commentary{
+    list-style:none;
+    margin-bottom:20px;
+    max-height:220px;
+    overflow-y:auto;
+}
+
+#commentary li{
+    background:#112d5c;
+    padding:12px;
+    margin-bottom:8px;
+    border-radius:8px;
+    border-left:4px solid #ffd60a;
+}
+
+#commentary::-webkit-scrollbar{
+    width:8px;
+}
+
+#commentary::-webkit-scrollbar-thumb{
+    background:#ffd60a;
+    border-radius:10px;
+}
+
+#commentary::-webkit-scrollbar-track{
+    background:#0a1128;
+}

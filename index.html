@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Scoreboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🏏 LIVE SCOREBOARD</h1>
+        <p>Ball By Ball Cricket Tracker</p>
+    </div>
+
+    <div class="team-info">
+        <div>
+            <h2>INDIA</h2>
+            <p>1st Innings</p>
+        </div>
+
+        <div class="score-section">
+            <h1 id="score">0/0</h1>
+            <p>Overs: <span id="overs">0.0</span></p>
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="card">
+            <h3>Balls Faced</h3>
+            <p id="balls">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Strike Rate</h3>
+            <p id="strikeRate">0.00</p>
+        </div>
+
+        <div class="card">
+            <h3>Run Rate</h3>
+            <p id="runRate">0.00</p>
+        </div>
+
+        <div class="card">
+            <h3>Wickets Left</h3>
+            <p id="wicketsLeft">10</p>
+        </div>
+    </div>
+
+    <h2 class="section">Score This Ball</h2>
+
+    <div class="buttons">
+        <button onclick="addRuns(0)">0</button>
+        <button onclick="addRuns(1)">1</button>
+        <button onclick="addRuns(2)">2</button>
+        <button onclick="addRuns(3)">3</button>
+        <button onclick="addRuns(4)">4</button>
+        <button onclick="addRuns(6)">6</button>
+        <button class="wicket-btn" onclick="addWicket()">WICKET</button>
+    </div>
+
+    <h2 class="section">Commentary</h2>
+
+    <ul id="commentary"></ul>
+
+    <button class="reset-btn" onclick="resetMatch()">
+        Reset Match
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
